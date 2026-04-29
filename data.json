@@ -1,0 +1,27 @@
+[
+    {
+        "user": "Aman",
+        "message": "Hello",
+        "time": "15:00"
+    },
+    {
+        "user": "Rathour",
+        "message": "Hie!",
+        "time": "15:01"
+    },
+    {
+        "user": "Rathour",
+        "message": "How are you ?",
+        "time": "15:01"
+    },
+    {
+        "user": "Praksh",
+        "message": "Iam good",
+        "time": "15:01"
+    },
+    {
+        "user": "Praksh",
+        "message": "What about you?",
+        "time": "15:01"
+    }
+]
